@@ -55,7 +55,7 @@ which it might be?? Idk im still getting used to it but its pretty cool especial
 
 here's what I was able to get to by the end of today!
 
-![work done](12.24.png)
+![work done](public/12.24.png)
 
 Basic frame + bed done, tmrw uhhhh probably doing screw inserts into this thing and getting a basic vertical frame done too
 
@@ -71,7 +71,7 @@ Got the basic mount for the hotend + parts to connect it to the base frame too -
 
 then i added the belt clamp, which is what actually connects the belt to the bed so it moves
 
-![belt](belt.png)
+![belt](public/belt.png)
 
 last thing was the two lift motors under the hinges, those are for moving the hotend up and down
 
@@ -79,4 +79,4 @@ tmrw's goal will be to get the lead screws in so the hotend can go up/down + the
 
 here's the updated thing so far!
 
-![printer](12.26.png)
+![printer](public/12.26.png)
