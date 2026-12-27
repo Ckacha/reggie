@@ -1,0 +1,25 @@
+https://www.instructables.com/How-to-Design-and-Build-a-3D-Printer/
+
+https://reprap.org/wiki/RepRap_Machines
+
+mgn rail
+    https://cad.onshape.com/documents/1407daba4e19f7511dcd6de5/w/fc56444489cfb96216f0748a/e/ae396f6885d1292330cf3a6e
+
+https://help.prusa3d.com/guide/7-heatbed-psu-assembly_172872
+
+BRACKETS!!
+    https://bitfab.parts/product/bracket-20mm-slot-6/
+
+nema model
+    https://www.innerscene.com/tools/library/3d-parts/nema-17-stepper-motor-17hs15-1504s-18351bc8
+
+https://www.framingtech.com/shop/tsn06m3-m3-slide-in-t-slot-nut-6mm-20-series-t-slot-584087
+https://www.robotdigg.com/product/1273
+
+could use this for the heated bed?
+    https://www.prusa3d.com/product/magnetic-heatbed-mk52-24v-assembly/
+    oh also the instructions show how this works well
+    https://help.prusa3d.com/guide/7-heatbed-psu-assembly_172872
+
+pretty cool youtuber
+    https://www.youtube.com/@mitsumakes
